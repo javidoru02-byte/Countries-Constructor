@@ -1,24 +1,24 @@
-function Сountry(title, capital, population, area) {
+function Country(title, capital, population, area) {
   this.title = title;
   this.capital = capital;
   this.population = population;
   this.area = area;
 }
 
-Сountry.prototype.showCountry = function () {
+Country.prototype.showCountry = function () {
   console.log(
     `Країна - ${this.title}. Cтолиця - ${this.capital}. Населення - ${this.population}. 
       Площа - ${this.area}`,
   );
 };
 
-const firstCountry = new Сountry(
+const firstCountry = new Country(
   "Україна",
   "Київ",
   "33 443 млн",
   "603 628 квадратних кілометрів",
 );
-const secondCountry = new Сountry(
+const secondCountry = new Country(
   "Китай",
   "Пекін",
   "1 41 млрд",
