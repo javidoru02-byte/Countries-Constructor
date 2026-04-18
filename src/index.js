@@ -5,16 +5,12 @@ function Сountry(title, capital, population, area) {
   this.area = area;
 }
 
-const proto = {};
-
-proto.showCountry = function () {
+Сountry.prototype.showCountry = function () {
   console.log(
     `Країна - ${this.title}. Cтолиця - ${this.capital}. Населення - ${this.population}. 
       Площа - ${this.area}`,
   );
 };
-
-Сountry.prototype = proto;
 
 const firstCountry = new Сountry(
   "Україна",
