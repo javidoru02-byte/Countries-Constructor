@@ -1,9 +1,23 @@
+/**
+ * Конструктор для створення об'єкта країни.
+ * @constructor
+ * @param {string} title - Назва країни
+ * @param {string} capital - Столиця країни
+ * @param {string} population - Населення країни
+ * @param {string} area - Площа країни
+ */
+
 function Country(title, capital, population, area) {
   this.title = title;
   this.capital = capital;
   this.population = population;
   this.area = area;
 }
+
+/**
+ * Виводить всю інформацію про країну в консоль.
+ * @returns {void}
+ */
 
 Country.prototype.showCountry = function () {
   console.log(
@@ -25,6 +39,11 @@ const secondCountry = new Country(
   "9,60 млн квадратних кілометрів",
 );
 
+/**
+ * Виводить у консоль всі власні властивості об'єкта (без методів).
+ * @param {Object} keyValueCountry - Будь-який об'єкт
+ * @returns {void}
+ */
 const showKeyAndValue = function (keyValueCountry) {
   for (const key in keyValueCountry) {
     if (keyValueCountry.hasOwnProperty(key)) {
@@ -37,3 +56,4 @@ firstCountry.showCountry();
 secondCountry.showCountry();
 
 showKeyAndValue(firstCountry);
+showKeyAndValue(secondCountry);
